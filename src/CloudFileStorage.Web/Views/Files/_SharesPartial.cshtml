@@ -1,0 +1,21 @@
+@model IReadOnlyList<FileShare>
+@if (!Model.Any())
+{
+    <p class="text-muted">Not shared with anyone yet.</p>
+}
+else
+{
+    <ul class="list-group">
+        @foreach (var s in Model)
+        {
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                <span>@s.SharedWithUsername <span class="text-muted">(@s.SharedWithEmail)</span></span>
+                <form asp-controller="Shares" asp-action="Revoke" method="post">
+                    <input type="hidden" name="FileId" value="@s.FileId" />
+                    <input type="hidden" name="SharedWithUserId" value="@s.SharedWithUserId" />
+                    <button class="btn btn-sm btn-outline-danger" type="submit">Revoke</button>
+                </form>
+            </li>
+        }
+    </ul>
+}

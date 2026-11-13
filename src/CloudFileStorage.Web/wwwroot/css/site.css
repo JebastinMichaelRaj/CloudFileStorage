@@ -1,0 +1,55 @@
+:root {
+    --brand-start: #4f46e5;
+    --brand-end: #06b6d4;
+    --surface: #f8fafc;
+}
+
+body {
+    background: var(--surface);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.app-navbar {
+    background: linear-gradient(90deg, var(--brand-start), var(--brand-end));
+}
+
+.auth-card {
+    border: none;
+    border-radius: 16px;
+}
+
+.upload-card {
+    border: none;
+    border-radius: 16px;
+}
+
+.drop-zone {
+    border: 2px dashed #c7d2fe;
+    border-radius: 14px;
+    background: #fff;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.drop-zone:hover,
+.drop-zone.dragover {
+    background: #eef2ff;
+    border-color: var(--brand-start);
+}
+
+.file-table th.sortable {
+    cursor: pointer;
+    user-select: none;
+}
+
+.card {
+    border-radius: 14px;
+}
+
+.table thead th {
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    color: #64748b;
+    border-bottom-width: 1px;
+}

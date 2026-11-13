@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>cloudfilestorage-web-secrets</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CloudFileStorage.Core\CloudFileStorage.Core.csproj" />
+    <ProjectReference Include="..\CloudFileStorage.DataAccess\CloudFileStorage.DataAccess.csproj" />
+    <ProjectReference Include="..\CloudFileStorage.Service\CloudFileStorage.Service.csproj" />
+  </ItemGroup>
+</Project>
